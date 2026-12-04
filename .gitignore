@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+# Generated
+backend/saved_artifacts/*
+!backend/saved_artifacts/.gitkeep
+backend/data/
+# Node
+node_modules/
+frontend/dist/
+*.log
